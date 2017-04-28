@@ -41,7 +41,7 @@ Antares.subscribeRenderer(({ action, mongoDiff }) => {
         let { id, collection, upsert, updateOp } = mongoDiff
 
         // Do the actual imperative update to the database
-        Collections[collection].update(id, updateOp, { upsert })
+        Collections[collection].update(id, updateOp, upsert)
     }
 })
 ```
