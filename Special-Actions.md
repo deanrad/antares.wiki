@@ -1,9 +1,9 @@
-# Antares.init
+## Antares.init
 
-# Antares.store
+## Antares.store
 
-# Antares.forget
+## Antares.forget
 
-# Antares.update
+## Antares.update
 
-# Antares.fetch
+## Antares.fetch
